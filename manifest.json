@@ -1,0 +1,10 @@
+{
+  "packages": [
+    {
+      "file": "GangBeastsModified.dll",
+      "version": "0.3.1",
+      "url": "https://github.com/paxtoncampos22-lgtm/gang-beasts-modified/releases/download/v0.3.1/GangBeastsModified.dll",
+      "sha256": "FC1AE4182D72E6C3722E651BA8136C296C7C21A785E3D6F2BACEF09C991352DD"
+    }
+  ]
+}
